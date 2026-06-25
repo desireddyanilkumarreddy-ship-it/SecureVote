@@ -1,0 +1,11 @@
+ElectionID,ElectionName,Year,Region
+1,General Election 2020,2020,National
+2,General Election 2024,2024,National
+3,North Regional Election,2022,North
+4,South Regional Election,2022,South
+5,East Regional Election,2022,East
+6,West Regional Election,2022,West
+7,North Primary Election,2024,North
+8,South Primary Election,2024,South
+9,East Primary Election,2024,East
+10,West Primary Election,2024,West
